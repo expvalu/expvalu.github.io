@@ -159,7 +159,7 @@ const LeadMe = () => {
   const front = (d, side = 0) => [bot.x + Math.sin(bot.a) * d + Math.cos(bot.a) * side, bot.y + Math.cos(bot.a) * d - Math.sin(bot.a) * side];
 
   return {
-    title: 'LeadMe', award: '2nd place, Hardware · YHack, Mar 2026',
+    title: 'LeadMe', award: '2nd place, Hardware · YHack at Yale University, Mar 2026',
     about: 'A white cane that steers. If something within 2 m blocks the middle of its view, it says “Stop!” and arcs toward the side with more room. Tap to put a chair in its way.',
     loop: ['forward', 'arc left', 'arc right'],
     links: [['Devpost', 'https://devpost.com/software/leadme-89gtl6'], ['Video', 'https://www.youtube.com/watch?v=9Jfd2hqdgIA']],

@@ -234,7 +234,7 @@ const Ember = () => {
   }
 
   return {
-    title: 'Ember', award: '1st place, Hardware · HackPrinceton, Apr 2026',
+    title: 'Ember', award: '1st place, Hardware · HackPrinceton at Princeton University, Apr 2026',
     about: 'It patrols a floor, finds a fire and puts it out with a real extinguisher, no network needed. A lamp shouldn’t fool it. Tap the floor to start a fire.',
     loop: ['patrol', 'detect', 'confirm', 'approach', 'extinguish'],
     links: [['Devpost', 'https://devpost.com/software/ember-rs7j9p'], ['Video', 'https://www.youtube.com/watch?v=eAb_lMbmE-w']],
