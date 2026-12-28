@@ -121,7 +121,7 @@ section { padding-top: 100px; scroll-margin-top: -84px; }
 .now .dot { background: var(--hot); box-shadow: 0 0 0 4px color-mix(in srgb, var(--hot) 24%, var(--bg)); }
 .job { padding-left: 17px; }
 .who { display: block; padding-right: 28px; line-height: 26px; }
-.who b { font-weight: 550; margin-right: 8px; }
+.who b { font-weight: 550; margin-right: 4px; }
 .who span { color: var(--dim); }
 .did { display: block; margin-top: 3px; color: var(--soft); }
 .job > button { position: relative; display: block; width: 100%; }
@@ -134,9 +134,9 @@ section { padding-top: 100px; scroll-margin-top: -84px; }
 .more.shut { grid-template-rows: 0fr; }
 .more p { max-width: 36em; margin-top: 12px; color: var(--soft); }
 .more .meta, .meta { font: 12.5px/1.6 var(--mono); color: var(--dim); }
-.more .meta a, .links a, .src { color: var(--ink); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 4px; transition: text-decoration-color .15s; }
+.more .meta a, .links a, .posts a, .src { color: var(--ink); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 4px; transition: text-decoration-color .15s; }
 .more .meta a { white-space: nowrap; }
-.more .meta a:hover, .links a:hover, .src:hover { text-decoration-color: var(--hot); }
+.more .meta a:hover, .links a:hover, .posts a:hover, .src:hover { text-decoration-color: var(--hot); }
 .more > div > :last-child { padding-bottom: 6px; }
 @media (max-width: 480px) { .who b { display: block; margin: 0; } .line > li { grid-template-columns: 46px 14px minmax(0, 1fr); } .line > li::before { left: 52px; } }
 
@@ -161,6 +161,8 @@ section { padding-top: 100px; scroll-margin-top: -84px; }
 .trio small { font: 12.5px/1.5 var(--mono); color: var(--dim); }
 .trio [aria-selected="true"] b { color: var(--ink); }
 .trio [aria-selected="true"] b::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--hot); margin-right: 7px; vertical-align: 2px; }
+.posts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 4px; font: 12.5px/1.9 var(--mono); }
+.posts a { justify-self: start; }
 h3 { font-size: 17px; font-weight: 550; line-height: 1.4; }
 .play { margin-top: 44px; }
 .play > p { margin-top: 6px; color: var(--dim); max-width: 35em; }
@@ -181,7 +183,7 @@ h3 { font-size: 17px; font-weight: 550; line-height: 1.4; }
   .bench { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .bench canvas { width: 100%; height: auto; aspect-ratio: 1; }
 }
-@media (max-width: 480px) { .trio { gap: 7px; } .trio small { font-size: 11.5px; } }
+@media (max-width: 480px) { .trio, .posts { gap: 7px; } .trio small, .posts { font-size: 11.5px; } }
 
 /* projects */
 .reel { display: flex; align-items: center; gap: 16px; margin-top: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--line); font: 13.5px/1 var(--mono); color: var(--dim); }
@@ -200,7 +202,7 @@ h3 { font-size: 17px; font-weight: 550; line-height: 1.4; }
 .slide h3 { font-size: 19px; }
 .slide > p { margin-top: 8px; color: var(--soft); max-width: 36em; }
 .slide > .meta { margin-top: 10px; max-width: none; }
-.slide > .meta b { font-weight: 500; color: var(--ink); margin-right: 14px; }
+.slide > .meta b { font-weight: 500; color: var(--ink); margin-right: 6.5px; }
 .slide > .meta a { white-space: nowrap; }
 .demo { margin-top: 22px; }
 .demo canvas { width: 100%; border-radius: 6px; background: var(--panel); }

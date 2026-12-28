@@ -8,6 +8,10 @@
     button.addEventListener('click', () => set(button.getAttribute('aria-expanded') !== 'true'));
   }
 
+  // A link straight to a section lands before the demos above it are drawn, so land again once they are.
+  if (performance.getEntriesByType('navigation')[0]?.type === 'navigate')
+    addEventListener('DOMContentLoaded', () => document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' }));
+
   // What shipped, day by day. Bar height is how busy the day was.
   const chart = document.querySelector('.days'), row = chart.querySelector('div'), say = chart.querySelector('p');
   const most = Math.max(...DAYS.map(d => d[1])), months = { '09': 'Sep', 10: 'Oct', 11: 'Nov', 12: 'Dec' }, idle = say.innerHTML;

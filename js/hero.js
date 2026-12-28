@@ -134,7 +134,7 @@
   }
 
   // It types a few examples by itself until someone takes over.
-  const demo = ['create a project', 'how much did I spend last month?', 'vectr stores', 'clone my voice', 'translate audio', 'stale api keys', 'count tokens offline'];
+  const demo = ['create a project', 'how much did I spend last month?', 'vector stores', 'clone my voice', 'translate audio', 'stale api keys', 'count tokens offline'];
   let turn = 0, timer = 0, text = demo[0];
   const type = s => { text = s; ghost.textContent = s; ghost.scrollLeft = 1e4; run(s); };
   const later = (f, ms) => { timer = setTimeout(() => { if (auto) f(); }, ms); };
